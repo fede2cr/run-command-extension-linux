@@ -1,6 +1,6 @@
 module github.com/Azure/run-command-extension-linux
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/Azure/azure-sdk-for-go v3.1.0-beta.0.20160802173609-87de771fcdf5+incompatible
@@ -9,7 +9,7 @@ require (
 	github.com/pkg/errors v0.7.1-0.20160627222352-a2d6902c6d2a
 	github.com/stretchr/testify v1.1.4-0.20160615092844-d77da356e56a
 	github.com/xeipuuv/gojsonschema v0.0.0-20160623135812-c539bca196be
-	golang.org/x/text v0.0.0-20160702143019-ce78b075c2fb
+	golang.org/x/text v0.39.0
 )
 
 require (
